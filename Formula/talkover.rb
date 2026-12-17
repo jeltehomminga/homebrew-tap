@@ -5,8 +5,8 @@
 class Talkover < Formula
   desc "Walks an iOS app in the Simulator with real VoiceOver and prints what it says"
   homepage "https://github.com/jeltehomminga/talkover"
-  url "https://github.com/jeltehomminga/talkover/releases/download/v0.7.0/talkover-0.7.0.tar.gz"
-  sha256 "4a622e435944fef3a6235361fa0810231a53bd5f16bf2e68b75b20dea659ff34"
+  url "https://github.com/jeltehomminga/talkover/releases/download/v0.8.0/talkover-0.8.0.tar.gz"
+  sha256 "53ec80100a08aeddffba4626621d5ac3c06f4d0a0bdc9177075a4e7c47284eee"
   license "Apache-2.0"
 
   # Nothing from Homebrew: zsh, bash, lockf, perl and jq come with macOS, jq in /usr/bin since macOS 15.
