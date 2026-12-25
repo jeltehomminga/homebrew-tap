@@ -5,8 +5,8 @@
 class Talkover < Formula
   desc "Prints what VoiceOver says in an iOS app, and TalkBack in an Android app"
   homepage "https://github.com/jeltehomminga/talkover"
-  url "https://github.com/jeltehomminga/talkover/releases/download/v0.13.1/talkover-0.13.1.tar.gz"
-  sha256 "bf62248fcdd9dad39dc41d03058dc8379c2fb09d9da7c83ffa690294a131a511"
+  url "https://github.com/jeltehomminga/talkover/releases/download/v0.14.0/talkover-0.14.0.tar.gz"
+  sha256 "888995ba2a3ed2c3207b61e9c9dcff03de0b197ff9b9e308ab971fa1fd0f18a4"
   license "Apache-2.0"
 
   # Nothing from Homebrew: zsh, bash, lockf, perl and jq come with macOS, jq in /usr/bin since macOS 15.
